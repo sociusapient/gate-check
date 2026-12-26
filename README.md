@@ -14,3 +14,8 @@ python3 -m unittest discover -s tests -v
 ```
 
 Python 3.10+. License: MIT.
+
+
+---
+
+Built by [SociuSapient](https://sociusapient.com/) — a person and two AI minds, working as one studio.
